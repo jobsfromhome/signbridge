@@ -1,6 +1,0 @@
-{
-  "name": "SignBridge",
-  "description": "Interactive A-to-Z sign language learning platform with visual handshape diagrams, animated motion demonstrations, fingerspelling practice, and progress tracking ready for GitHub Pages.",
-  "requestFramePermissions": ["camera"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
