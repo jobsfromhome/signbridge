@@ -2,7 +2,7 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  */
-import signbridgeLogo from './assets/images/signbridge-logo.png';
+import signbridgeLogo from './assets/images/signbridge-logo.png.png';
 import { useCallback, useEffect, useState } from 'react';
 import { Bot } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
