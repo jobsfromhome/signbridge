@@ -2,7 +2,7 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  */
-
+import signbridgeLogo from './assets/images/signbridge-logo.png';
 import { useCallback, useEffect, useState } from 'react';
 import { Bot } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
@@ -120,13 +120,18 @@ export function App() {
       <header className="border-b border-slate-200/90 bg-white/95 backdrop-blur-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
           {/* Zone 1: Single-line Brand Wordmark */}
-          <button
-            type="button"
-            onClick={() => navigateTo('overview')}
-            className="font-display text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 hover:text-[#1D4ED8] transition-colors"
-          >
-            SignBridge
-          </button>
+         <button
+  type="button"
+  onClick={() => navigateTo('overview')}
+  className="shrink-0 flex items-center hover:opacity-90 transition-opacity"
+  aria-label="SignBridge home"
+>
+  <img
+    src={signbridgeLogo}
+    alt="SignBridge"
+    className="h-11 w-auto max-w-[190px] object-contain"
+  />
+</button>
 
           {/* Zone 2: Concise single-line nav links */}
           <nav
